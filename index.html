@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAC Lanches | Sua fome encontrou o seu próximo nível</title>
+  <meta name="description" content="Lanchonete PAC Lanches em Muriaé - MG. Cachorrões, burgers artesanais, porções, combos especiais e delivery." />
+  <meta name="theme-color" content="#08080A" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="maze-bg" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="PAC Lanches, ir para o início">
+        <img class="brand-logo" src="https://storage.googleapis.com/prod-cardapio-web/uploads/company/logo/14331/4b4ccba5Sem_nome__Logotipo_.png" alt="Logo PAC Lanches" />
+      </a>
+
+      <nav class="nav-desktop" aria-label="Menu principal">
+        <a href="#inicio" data-nav="inicio">Início</a>
+        <a href="#cardapio" data-nav="cardapio">Cardápio</a>
+        <a href="#promocoes" data-nav="promocoes">Promoções</a>
+        <a href="#pedidos" data-nav="pedidos">Pedidos</a>
+        <a href="#sobre" data-nav="sobre">Sobre</a>
+        <a href="#contato" data-nav="contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="account-slot" id="accountSlot"></div>
+        <a href="#carrinho" class="cart-btn" aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="20" r="1.6" />
+            <circle cx="18" cy="20" r="1.6" />
+            <path d="M2 3h3l2.4 12h11.2l2-8H6" />
+          </svg>
+          <span class="cart-label">Carrinho</span>
+          <b id="cartCount">0</b>
+        </a>
+        <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="navMobile" aria-label="Menu mobile">
+      <a href="#inicio" data-nav="inicio">Início</a>
+      <a href="#cardapio" data-nav="cardapio">Cardápio</a>
+      <a href="#promocoes" data-nav="promocoes">Promoções</a>
+      <a href="#pedidos" data-nav="pedidos">Pedidos</a>
+      <a href="#sobre" data-nav="sobre">Sobre</a>
+      <a href="#contato" data-nav="contato">Contato</a>
+      <div class="nav-mobile-actions" id="mobileAccount"></div>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/company/logo/14331/4b4ccba5Sem_nome__Logotipo_.png" alt="PAC Lanches" class="footer-logo" />
+        <p>Lanchonete em Muriaé - MG. Cachorrões, burgers e combos feitos na hora, com sabor nível máximo.</p>
+        <div class="ghost-row" aria-hidden="true">
+          <span class="ghost-dot cyan"></span><span class="ghost-dot orange"></span><span class="ghost-dot pink"></span>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Navegue</h3>
+        <ul class="footer-list">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#promocoes">Promoções</a></li>
+          <li><a href="#pedidos">Meus pedidos</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Contato</h3>
+        <ul class="footer-list">
+          <li><a href="https://wa.me/5532999999999" target="_blank" rel="noreferrer">WhatsApp (32) 99999-9999</a></li>
+          <li><a href="https://instagram.com/paclanches" target="_blank" rel="noreferrer">@paclanches</a></li>
+          <li>Endereço a confirmar — Muriaé, MG</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Horários</h3>
+        <ul class="footer-list footer-hours">
+          <li><span>Terça a quinta</span><b>18h às 23h</b></li>
+          <li><span>Sexta e sábado</span><b>18h às 00h</b></li>
+          <li><span>Domingo</span><b>18h às 23h</b></li>
+          <li><span>Segunda</span><b>Fechado</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> PAC Lanches · Muriaé - MG</span>
+      <span class="arcade">GAME OVER NA FOME</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5532999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20PAC%20Lanches." target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.2 0 1.3.9 2.5 1 2.7.2.2 1.8 2.9 4.4 3.9 2.1.8 2.6.7 3.1.6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.1-.4-.2Z" />
+    </svg>
+  </a>
+
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p style="padding:24px;text-align:center">Ative o JavaScript para navegar pelo site da PAC Lanches.</p>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
